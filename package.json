@@ -1,0 +1,15 @@
+{
+  "name": "polymarket-trader",
+  "version": "1.0.0",
+  "main": "polymarket-trader.cjs",
+  "scripts": {
+    "start": "node polymarket-trader.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ethers": "^6.16.0",
+    "express": "^5.2.1"
+  }
+}
